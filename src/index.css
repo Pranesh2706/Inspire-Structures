@@ -1,0 +1,27 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary: #6366f1;
+  --secondary: #8b5cf6;
+  --dark: #111827;
+  --light: #f9fafb;
+  --text: #374151;
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: var(--light);
+  color: var(--text);
+}
+
+a {
+  text-decoration: none;
+}
+
+#root {
+  min-height: 100vh;
+}
